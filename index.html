@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DDL:MOBISEL</title>
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+        <script src="./js/controllers/board.js"></script>
+        <script src="./js/models/mobisel.js"></script>
+        <script src="./js/models/weapon.js"></script>
+        <script src="./js/models/vermin.js"></script>
+        <script src="./js/models/element.js"></script>
+        <script src="./js/events/Event.js"></script>
+        <script src="./js/events/Reload.js"></script>
+        <script src="./js/events/GameStart.js"></script>
+        <script src="./js/events/Move.js"></script>
+        <script src="./js/events/SelectEvent.js"></script>
+        <script src="./js/events/HeroAppears.js"></script>
+        <script src="./js/events/Valuables.js"></script>
+        <script src="./js/events/GetMissile.js"></script>
+        <script src="./js/events/GetShield.js"></script>
+        <script src="./js/events/GetAMR.js"></script>
+        <script src="./js/events/GetRifle.js"></script>
+        <script src="./js/events/SafePoint.js"></script>
+        <script src="./js/events/Trap.js"></script>
+        <script src="./js/events/VerminBattle.js"></script>
+        <script src="./js/events/TyrantBattle.js"></script>
+        <script src="./js/events/ResultBattle.js"></script>
+        <script src="./js/events/EnchantTyrant.js"></script>
+        <script src="./js/events/RegenerateTyrant.js"></script>
+        <script src="./js/events/BaseCamp.js"></script>
+        <script src="./js/events/EnchantWeapon.js"></script>
+        <script src="./js/events/SelectEnchant.js"></script>
+        <script src="./js/events/End.js"></script>
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <table>
+            <tr>
+                <td colspan="4" class="border">
+                    <div id="title">Title</div>
+                    <div id="message">Message</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4" class="border">
+                    <div id="position">Title</div>
+                </td>
+            </tr>
+            <tr>
+                <td class="border">
+                    <div id="lsWeaponInfo"></div>
+                    <button type="button" id="lsWeaponButton">対物ライフル</button>
+                </td>
+                <td rowspan="2" class="border">
+                    <div id="pcInfo"></div>
+                </td>
+                <td rowspan="2" class="border">
+                    <div id="enemyInfo"></div>
+                </td>
+                <td class="border">
+                    <div id="rsWeaponInfo"></div>
+                    <button type="button" id="rsWeaponButton">ミサイルランチャー</button>
+                </td>
+            </tr>
+            <tr>
+                <td class="border">
+                    <div id="laWeaponInfo"></div>
+                    <button type="button" id="laWeaponButton">白兵武器</button>
+                </td>
+                <td  class="border">
+                    <div id="raWeaponInfo"></div>
+                    <button type="button" id="raWeaponButton">マシンガン</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button type="button" id="backwardButton">◀◀</button>
+                </td>
+                <td colspan="2">
+                    <button type="button" id="submitButton">〇</button>
+                </td>
+                <td>
+                    <button type="button" id="forwardButton">▶</button>
+                </td>
+            </tr>
+        </table>
+        <script src="./js/main.js"></script>
+    </body>
+</html>

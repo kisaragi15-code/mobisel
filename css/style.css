@@ -1,0 +1,52 @@
+table {
+    background-color: #000000;
+    width: 544px;
+    font-size: 10px;
+    margin-inline: auto;
+}
+
+td {
+    text-align: center;
+    vertical-align: top;
+    width: 136px;
+}
+
+div {
+    background-color: #000000;
+    color: #00FF66;
+    text-align: left !important;
+    margin: 3px;
+}
+
+button {
+    display: flex;
+    justify-content: center; /* 横方向の中央寄せ */
+    color: #000000;
+    width: 128px;
+    font-size: 10px;
+    display: block;
+    margin: auto;
+}
+
+#title {
+    width: 544px;
+    font-size: 20px;
+}
+
+#message {
+    width: 544px;
+    font-size: 14px;
+}
+
+#position {
+    width: 544px;
+    font-size: 14px;
+}
+
+.border {
+    border: 1px solid #00FF66;
+}
+
+.warn {
+    color: #FF6600;
+}
